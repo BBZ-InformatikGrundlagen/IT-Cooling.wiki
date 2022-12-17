@@ -3,19 +3,19 @@ Grundidee unseres Projekts ist es, einen Temperatursensor mit verschiedenen Funk
 Programmiersprache: C
 
 Komponenten:
--MicroBit
--LED's
--Widerstände
--Motor
--Ventilator
+* -MicroBit
+* -LED's
+* -Widerstände
+* -Motor
+* -Ventilator
 
 Soll:
-Temperatur <25° Celsius: grüne LED leuchtet, Ventilator ausgeschaltet.
-Temperatur 25-30°Celsius: gelbe LED leuchtet,  Ventilator dreht mit gedrosselter Geschwindigkeit,  MicroBit gibt ein akustisches Signal aus
-Temperatur >30° Celsius: rote LED blinkt dauerhaft,  Ventilator dreht mit max. Geschwindigkeit, dauerhaftes akustisches Signal
+* Temperatur <25° Celsius: grüne LED leuchtet, Ventilator ausgeschaltet.
+* Temperatur 25-30°Celsius: gelbe LED leuchtet,  Ventilator dreht mit gedrosselter Geschwindigkeit,  MicroBit gibt ein akustisches Signal aus
+* Temperatur >30° Celsius: rote LED blinkt dauerhaft,  Ventilator dreht mit max. Geschwindigkeit, dauerhaftes akustisches Signal
 
 Wunsch: 
-Mit Button A kann der Piepser ausgeschaltet werden.
-Mit Button B kann der Ventilator ausgeschaltet werden
+* Mit Button A kann der Piepser ausgeschaltet werden.
+* Mit Button B kann der Ventilator ausgeschaltet werden
 
 
