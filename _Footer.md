@@ -10,7 +10,9 @@ Komponenten:
 -Ventilator
 
 Soll:
-Wenn die Temperatur <25° Celsius beträgt, soll die grüne LED leuchten und der Ventilator ausgeschaltet sein. Wenn der Temperaturbereich 25-30° Celsius beträgt, soll die gelbe LED leuchten und der Ventilator mit gedrosselter Geschwindigkeit drehen. Ausserdem soll der MicroBit ein akustisches Signal ausgeben. Im Temperaturbereich >30° Celsius soll die rote LED dauerhaft blinken, der Ventilator mit max. Geschwindigkeit drehen und das akustische Signal soll dauerhaft ertönen.
+Temperatur <25° Celsius: grüne LED leuchtet, Ventilator ausgeschaltet.
+Temperatur 25-30°Celsius: gelbe LED leuchtet,  Ventilator dreht mit gedrosselter Geschwindigkeit,  MicroBit gibt ein akustisches Signal aus
+Temperatur >30° Celsius: rote LED blinkt dauerhaft,  Ventilator dreht mit max. Geschwindigkeit, dauerhaftes akustisches Signal
 
 Wunsch: 
 Mit Button A kann der Piepser ausgeschaltet werden.
