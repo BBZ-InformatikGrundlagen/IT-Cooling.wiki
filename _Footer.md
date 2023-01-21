@@ -12,7 +12,7 @@ Komponenten:
 Soll:
 * Temperaturanzeige
 * Temperatur <25° Celsius: grüne LED leuchtet, Ventilator ausgeschaltet.
-* Temperatur 25-30°Celsius: gelbe LED leuchtet,  Ventilator dreht mit gedrosselter Geschwindigkeit,  MicroBit gibt ein akustisches Signal aus
+* Temperatur 25-30°Celsius: gelbe LED leuchtet,  Ventilator dreht mit gedrosselter Geschwindigkeit.
 * Temperatur >30° Celsius: rote LED blinkt dauerhaft,  Ventilator dreht mit max. Geschwindigkeit, dauerhaftes akustisches Signal
 
 Wunsch: 
